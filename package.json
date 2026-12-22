@@ -1,0 +1,11 @@
+{
+	"name": "roar-build-archive",
+	"private": true,
+	"type": "module",
+	"license": "MIT",
+	"packageManager": "bun@1.4.4",
+	"scripts": {
+		"update": "bun update.ts",
+		"test": "bun test"
+	}
+}
